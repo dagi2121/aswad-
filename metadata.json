@@ -1,0 +1,6 @@
+{
+  "name": "ASWAD™ Studio",
+  "description": "Elite Identity & Commercial Design Studio for premium product, commercial, and engineering brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
